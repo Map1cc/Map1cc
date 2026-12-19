@@ -1,6 +1,6 @@
 <div align="center">
 
-  ![maple](https://komarev.com/ghpvc/?username=Map1cc&label=🍁%20&color=ff7fd8&style=flat)
+  ![maple](https://komarev.com/ghpvc/?username=Map1cc&label=🍁%20&color=c18088&style=flat)
  </div>
  
 <div class="row">
