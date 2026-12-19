@@ -1,3 +1,8 @@
+<div align="center">
+
+  ![maple](https://komarev.com/ghpvc/?username=Map1cc&label=🍁%20&color=ff7fd8&style=flat)
+ </div>
+ 
 <div class="row">
   <img align="left" src="https://github.com/user-attachments/assets/19be04db-8676-44e2-9aee-2bd4ce38c6d7" height="250"
     </div>
