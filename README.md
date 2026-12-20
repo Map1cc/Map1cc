@@ -13,6 +13,7 @@
    ${\color{#c18088}ｇｒｅｅｔｉｎｇｓ ,}$ 
 
  ${\color{#c18088}𝘤𝘢𝘭𝘭\quad 𝘮𝘦}$ :   ${\color{#c18088}𝗠𝗮𝗽𝗹𝗲}$ ${\color{#c18088}/}$ ${\color{#c18088}𝗘𝗹𝗶𝗷𝗮𝗵}$
+ 
  ${\color{#c18088}𝘢𝘯𝘺\quad 𝘱𝘳𝘰𝘯𝘰𝘶𝘯𝘴\quad 𝘶𝘯𝘭𝘦𝘴𝘴\quad 𝘯𝘦𝘰𝘴.}$
 
 ${\color{#c18088}𝘔𝘪𝘯𝘰𝘳\quad ,\quad 𝘉𝘢𝘴𝘪𝘤\quad dni\quad 𝘤𝘳𝘪𝘵𝘦𝘳𝘪𝘢.\quad ,\quad 𝘪𝘸𝘤}$
