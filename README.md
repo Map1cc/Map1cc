@@ -20,7 +20,8 @@ ${\color{#c18088}𝘔𝘪𝘯𝘰𝘳\quad ,\quad 𝘉𝘢𝘴𝘪𝘤\quad dni\
 
 ${\color{#c18088}𝘤×𝘩\quad 𝘰𝘳\quad 𝘢𝘴𝘬,}$
 
-
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31z4ohlnbgjdltbxkk2jjj5kbwzy&cover_image=true&theme=natemoo-re&show_offline=false&background_color=824465&interchange=false&profanity=false&hide_remaster=false&bar_color=e89b9b&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
+ 
   ${\color{#c18088}sᥕᥱᥱ𝗍һᥱᥲr𝗍s ♡}$
 </div>
 <p align="center"> 
