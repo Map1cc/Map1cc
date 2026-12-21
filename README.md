@@ -38,7 +38,7 @@ ${\color{#c18088}𝘤×𝘩\quad 𝘰𝘳\quad 𝘢𝘴𝘬,}$
 
 <div align="center"
 
-  [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Rye&duration=950&pause=1020&color=C18088&width=435&lines=I+try+to+picture+you+but+I+can't;'Cause+we+could+be+immortals!+;Immortals!+;Just+not+for+long%2C+;For+long;And+live+with+me+forever+now%2C+;You+pull+the+black+curtains+down;Just+not+for+long;For+long!+)](https://git.io/typing-svg)
+  [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Rye&duration=950&pause=1020&color=C18088&width=435&lines=I+try+to+picture+me+without+you+but+I+can't;'Cause+we+could+be+immortals!+;Immortals!+;Just+not+for+long%2C+;For+long;And+live+with+me+forever+now%2C+;You+pull+the+black+curtains+down;Just+not+for+long;For+long!+)](https://git.io/typing-svg)
   </div>
 
 #
