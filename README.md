@@ -19,14 +19,10 @@
 ${\color{#c18088}𝘔𝘪𝘯𝘰𝘳\quad ,\quad 𝘉𝘢𝘴𝘪𝘤\quad dni\quad 𝘤𝘳𝘪𝘵𝘦𝘳𝘪𝘢.\quad ,\quad 𝘪𝘸𝘤}$
 
 ${\color{#c18088}𝘤×𝘩\quad 𝘰𝘳\quad 𝘢𝘴𝘬,}$
-</div>
 
-<p align="left">
 
   ${\color{#c18088}sᥕᥱᥱ𝗍һᥱᥲr𝗍s ♡}$
-
-</p>
-
+</div>
 <p align="center"> 
   <a href="https://github.com/voIdlinxg">
   <img src="https://github.com/user-attachments/assets/b2768c92-4a68-4edd-a25a-253668939d57" width="50">
